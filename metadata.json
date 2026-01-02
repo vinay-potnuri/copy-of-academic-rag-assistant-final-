@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Academic RAG Assistant",
+  "description": "Source-verified academic Q&A system using RAG and Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
