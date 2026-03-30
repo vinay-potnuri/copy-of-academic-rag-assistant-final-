@@ -147,3 +147,11 @@ GEMINI_API_KEY=your_google_gemini_api_key
 ## 📜 License
 
 This project is developed for **academic and hackathon purposes**.
+
+📸 Screenshots
+
+
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/11466a2f-4fe9-4824-8e26-ac86f754a2cc" />
+
+
+
